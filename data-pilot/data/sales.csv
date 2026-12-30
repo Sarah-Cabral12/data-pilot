@@ -1,0 +1,9 @@
+pedido_id,cliente_id,data,status,categoria,cidade,quantidade,preco_unitario
+1001,C01,2026-01-10,concluido,Eletronicos,Manaus,1,1200.00
+1002,C02,2026-01-18,concluido,Acessorios,Manaus,2,150.00
+1003,C03,2026-01-25,cancelado,Eletronicos,Belem,1,800.00
+1004,C01,2026-02-05,concluido,Casa,Manaus,3,90.00
+1005,C04,2026-02-19,concluido,Eletronicos,Belem,1,2100.00
+1006,C05,2026-03-03,concluido,Acessorios,Santarem,4,75.00
+1007,C02,2026-03-14,cancelado,Casa,Manaus,1,120.00
+1008,C06,2026-03-28,concluido,Eletronicos,Manaus,1,950.00
